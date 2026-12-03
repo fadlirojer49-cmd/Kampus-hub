@@ -50,3 +50,9 @@
 #detail-mahasiswa p {
     margin: 6px 0;
 }
+
+.item-mahasiswa {
+    padding: 6px;
+    border-bottom: 1px solid #ddd;
+    cursor: pointer;
+}
